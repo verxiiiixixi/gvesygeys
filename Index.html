@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixso HTML</title>
+  <link rel="stylesheet" href="css/font.css">
+  <script src="js/animation.js"></script>
+  <style>
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ol,ul,menu {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+ol li::marker, ul li::before {
+  letter-spacing: 0;
+}
+
+.scroll-container > div {
+  width: 100%;
+}
+
+.container > div {
+  width: 100%;
+}
+
+.Pixso-canvas-0_1 > div {
+  width: 100%;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body { 
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: white;
+}
+    
+span {
+  word-break: break-word;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-container {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}
+
+.Pixso-canvas-0_1 {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-frame-9_7 {
+  width: 100%;
+  height: 3376px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  overflow-y: auto;
+  background-color: rgba(240.28846740722656, 240.28846740722656, 240.28846740722656, 1);
+}
+
+.Pixso-group-32_62 {
+  width: 390px;
+  height: 477px;
+  position: absolute;
+  left: 0px;
+  top: 129px;
+}
+
+.Pixso-rectangle-19_2 {
+  width: 390px;
+  height: 477px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  border-radius: 0px 0px 80px 80px;
+  background-color: rgba(221.25, 221.25, 221.25, 1);
+}
+
+.shadow-blend-19_2-0 {
+  position: absolute;
+  inset: 0;
+  box-shadow: 0px 4px 8.699999809265137px 0px rgba(0, 0, 0, 0.07000000149595971) ;
+  pointer-events: none;
+  mix-blend-mode: normal;
+  border-radius: 0px 0px 80px 80px;
+}
+
+.shadow-blend-19_2-1 {
+  position: absolute;
+  inset: 0;
+  box-shadow: 0px 4px 11.600000381469727px 0px rgba(0, 0, 0, 0.25) inset;
+  pointer-events: none;
+  mix-blend-mode: normal;
+  border-radius: 0px 0px 80px 80px;
+}
+
+.Pixso-vector-32_59 {
+  position: absolute;
+  inset: 0% -1.3422820166550211% -2.507836990595611% -1.3422820166550211% ;
+  background-image: url(./image/Vector3.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-32_59 {
+  position: absolute;
+  left: 11.79%;
+  right: 11.79%;
+  top: 27.88%;
+  bottom: 5.24%;
+  width: 297.9999694824219px;
+  height: 319px;
+}
+
+.Pixso-paragraph-9_102 {
+  font-size: 36px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 42px;
+  position: absolute;
+  left: 17px;
+  top: 169px;
+}
+
+.Pixso-text-19_32 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: Bold;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 397px;
+  height: 73px;
+  position: absolute;
+  left: 9px;
+  top: 664px;
+}
+
+.Pixso-paragraph-19_32_0 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_32_0_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_32_1 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_32_1_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_21 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 254px;
+  height: 38px;
+  position: absolute;
+  left: 13px;
+  top: 1244px;
+}
+
+.Pixso-paragraph-32_52 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 254px;
+  height: 38px;
+  position: absolute;
+  left: 13px;
+  top: 1244px;
+}
+
+.Pixso-paragraph-19_53 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 254px;
+  height: 61px;
+  position: absolute;
+  left: 14px;
+  top: 1588px;
+}
+
+.Pixso-text-19_67 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: Bold;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 346px;
+  height: 61px;
+  position: absolute;
+  left: 15px;
+  top: 1955px;
+}
+
+.Pixso-paragraph-19_67_0 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_67_0_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_67_1 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_67_1_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-9_23 {
+  font-size: 20px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  text-align: center;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 42px;
+  position: absolute;
+  left: 17px;
+  top: 219px;
+}
+
+.Pixso-text-19_13 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: Medium;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 135px;
+  position: absolute;
+  left: 9px;
+  top: 754px;
+}
+
+.Pixso-paragraph-19_13_0 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_13_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_13_0_2 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_13_1 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_13_2 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-19_13_2_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-19_36 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 69px;
+  position: absolute;
+  left: 13px;
+  top: 1336px;
+}
+
+.Pixso-paragraph-19_54 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 69px;
+  position: absolute;
+  left: 14px;
+  top: 1703px;
+}
+
+.Pixso-paragraph-19_68 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 62px;
+  position: absolute;
+  left: 15px;
+  top: 2070px;
+}
+
+.Pixso-rectangle-19_84 {
+  width: 418px;
+  height: 157px;
+  position: absolute;
+  left: -15px;
+  top: -28px;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-paragraph-19_3 {
+  font-size: 24px;
+  font-family: "Vipnagorgialla-Regular";
+  font-weight: 400;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 134px;
+  height: 30px;
+  position: absolute;
+  left: 25px;
+  top: 74px;
+}
+
+.Pixso-symbol-32_15 {
+  width: 21px;
+  height: 16px;
+  position: absolute;
+  left: 328px;
+  top: 80px;
+  background-color: transparent;
+}
+
+.Pixso-vector-19_4 {
+  width: 100%;
+  height: 18.75%;
+  background-image: url(./image/Vector1.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 81.25%;
+}
+
+.Pixso-vector-19_5 {
+  width: 100%;
+  height: 18.75%;
+  background-image: url(./image/Vector2.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 50%;
+  bottom: 31.25%;
+}
+
+.Pixso-vector-19_6 {
+  width: 100%;
+  height: 18.75%;
+  background-image: url(./image/Vector3.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 100%;
+  bottom: -18.75%;
+}
+
+.Pixso-vector-19_15 {
+  position: absolute;
+  inset: -150% -0.7936258052390734% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line1.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-19_15 {
+  position: absolute;
+  left: 9px;
+  top: 920.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-vector-19_35 {
+  position: absolute;
+  inset: -150% -0.7936258052390734% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line2.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-19_35 {
+  position: absolute;
+  left: 13px;
+  top: 1308.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-vector-19_55 {
+  position: absolute;
+  inset: -150% -0.7936258052390734% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line3.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-19_55 {
+  position: absolute;
+  left: 14px;
+  top: 1675.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-vector-19_69 {
+  position: absolute;
+  inset: -150% -0.7936258052390734% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line4.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-19_69 {
+  position: absolute;
+  left: 15px;
+  top: 2042.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-rectangle-19_19 {
+  width: 364px;
+  height: 198px;
+  position: absolute;
+  left: 13px;
+  top: 979px;
+  border-radius: 0px 110px 0px 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(./image/a445cca601ccefcbe0d46d3ffc333c6062e470af.png);
+}
+
+.Pixso-symbol-19_40 {
+  width: 127px;
+  height: 28px;
+  position: absolute;
+  left: 14px;
+  top: 1443px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-19_37 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 82.68%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 17.32%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-19_39 {
+  width: 14.96%;
+  height: 3.57%;
+  background-image: url(./image/Arrow10.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 85.04%;
+  right: 0%;
+  top: 42.86%;
+  bottom: 53.57%;
+}
+
+.Pixso-frame-19_58 {
+  width: 127px;
+  height: 28px;
+  position: absolute;
+  left: 13px;
+  top: 1810px;
+  background-color: transparent;
+  mix-blend-mode: normal;
+}
+
+.Pixso-paragraph-3_3 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  text-align: left;
+  letter-spacing: 0em;
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 82.68%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 17.32%;
+  top: 0%;
+  bottom: 0%;
+  mix-blend-mode: normal;
+}
+
+.Pixso-vector-3_4 {
+  width: 14.96%;
+  height: 3.57%;
+  background-image: url(./image/Arrow12.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 85.04%;
+  right: 0%;
+  top: 42.86%;
+  bottom: 53.57%;
+}
+
+.Pixso-frame-19_70 {
+  width: 127px;
+  height: 28px;
+  position: absolute;
+  left: 14px;
+  top: 2170px;
+  background-color: transparent;
+  mix-blend-mode: normal;
+}
+
+.Pixso-paragraph-3_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  text-align: left;
+  letter-spacing: 0em;
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 82.68%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 17.32%;
+  top: 0%;
+  bottom: 0%;
+  mix-blend-mode: normal;
+}
+
+.Pixso-vector-3_2 {
+  width: 14.96%;
+  height: 3.57%;
+  background-image: url(./image/Arrow11.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 85.04%;
+  right: 0%;
+  top: 42.86%;
+  bottom: 53.57%;
+}
+
+.Pixso-rectangle-19_79 {
+  width: 363.7894592285156px;
+  height: 264px;
+  position: absolute;
+  left: 12px;
+  top: 2326px;
+  border-radius: 0px 110px 0px 110px;
+  background-size: 121.2963% 125.3588%;
+  background-position: -30.32px -30.32px;
+  background-repeat: no-repeat;
+  background-image: url(./image/9df3d009e8b8f7ac17b85340815e30c952e9b8f8.png);
+}
+
+.Pixso-rectangle-19_85 {
+  width: 390px;
+  height: 658px;
+  position: absolute;
+  left: 0px;
+  top: 2735px;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-paragraph-19_86 {
+  font-size: 32px;
+  font-family: "Vipnagorgialla-Regular";
+  font-weight: 400;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 207px;
+  height: 38px;
+  position: absolute;
+  left: 15px;
+  top: 2766px;
+}
+
+.Pixso-paragraph-19_88 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 67px;
+  height: 21px;
+  position: absolute;
+  left: 15px;
+  top: 2831px;
+}
+
+.Pixso-paragraph-19_90 {
+  font-size: 14px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 145px;
+  height: 21px;
+  position: absolute;
+  left: 15px;
+  top: 2881px;
+}
+
+.Pixso-paragraph-19_91 {
+  font-size: 14px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 177px;
+  height: 21px;
+  position: absolute;
+  left: 15px;
+  top: 2914px;
+}
+
+.Pixso-vector-46_7 {
+  position: absolute;
+  inset: 0% 0% 0% 0% ;
+  background-image: url(./image/Vector4.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-46_7 {
+  position: absolute;
+  left: -109px;
+  top: 3036px;
+  width: 557px;
+  height: 343px;
+}
+
+.Pixso-vector-46_8 {
+  position: absolute;
+  inset: 0% 0% 0% 0% ;
+  background-image: url(./image/Vector50.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-46_8 {
+  position: absolute;
+  left: -119px;
+  top: 3152px;
+  width: 557px;
+  height: 343px;
+}
+
+.Pixso-vector-46_9 {
+  position: absolute;
+  inset: 0% 0% 0% 0% ;
+  background-image: url(./image/Vector5.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-46_9 {
+  position: absolute;
+  left: -96px;
+  top: 3267px;
+  width: 557px;
+  height: 343px;
+}
+
+.Pixso-vector-46_13 {
+  width: 6.92%;
+  height: 0.8%;
+  background-image: url(./image/Vector2.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 3.85%;
+  right: 89.23%;
+  top: 88.03%;
+  bottom: 11.17%;
+}
+
+.Pixso-vector-46_15 {
+  width: 6.93%;
+  height: 0.8%;
+  background-image: url(./image/Vector1.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 14.1%;
+  right: 78.97%;
+  top: 88.03%;
+  bottom: 11.17%;
+}
+
+.Pixso-vector-46_19 {
+  width: 6.92%;
+  height: 0.8%;
+  background-image: url(./image/Vector0.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 24.36%;
+  right: 68.72%;
+  top: 88.03%;
+  bottom: 11.17%;
+}
+
+.Pixso-frame-19_41 {
+  width: 100%;
+  height: 844px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-rectangle-57_42 {
+  width: 390px;
+  height: 844px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  background-color: rgba(240.28846740722656, 240.28846740722656, 240.28846740722656, 1);
+}
+
+.Pixso-symbol-32_76 {
+  width: 78px;
+  height: 22px;
+  position: absolute;
+  left: 22px;
+  top: 71px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-19_49 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 71.79%;
+  height: 100%;
+  position: absolute;
+  left: 28.21%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-19_50 {
+  width: 24.36%;
+  height: 4.55%;
+  background-image: url(./image/Arrow22.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 75.64%;
+  top: 50%;
+  bottom: 45.45%;
+}
+
+.Pixso-paragraph-32_54 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 254px;
+  height: 38px;
+  position: absolute;
+  left: 22px;
+  top: 133px;
+}
+
+.Pixso-text-32_56 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: Medium;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 607px;
+  position: absolute;
+  left: 22px;
+  top: 211px;
+}
+
+.Pixso-ordered_list-32_56_0 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-32_56_0_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_0_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_1 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_2 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_2_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_3 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-32_56_4 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-32_56_4_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_4_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_5 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_6 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_6_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_7 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-32_56_8 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-32_56_8_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_8_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_9 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_10 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_10_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-32_56_11 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-32_56_11_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-frame-19_61 {
+  width: 100%;
+  height: 844px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-rectangle-57_40 {
+  width: 390px;
+  height: 844px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  background-color: rgba(240.28846740722656, 240.28846740722656, 240.28846740722656, 1);
+}
+
+.Pixso-symbol-32_71 {
+  width: 78px;
+  height: 22px;
+  position: absolute;
+  left: 22px;
+  top: 71px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_68 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 71.79%;
+  height: 100%;
+  position: absolute;
+  left: 28.21%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-32_69 {
+  width: 24.36%;
+  height: 4.55%;
+  background-image: url(./image/Arrow21.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 75.64%;
+  top: 50%;
+  bottom: 45.45%;
+}
+
+.Pixso-group-46_24 {
+  width: 254px;
+  height: 61px;
+  position: absolute;
+  left: 22px;
+  top: 133px;
+}
+
+.Pixso-paragraph-46_22 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 254px;
+  height: 61px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.Pixso-text-46_25 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: Medium;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 607px;
+  position: absolute;
+  left: 20px;
+  top: 234px;
+}
+
+.Pixso-ordered_list-46_25_0 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_25_0_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_0_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_1 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_2 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_2_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_3 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-46_25_4 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_25_4_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_4_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_5 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_6 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_6_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_7 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-46_25_8 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_25_8_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_8_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_9 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_10 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_10_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_25_11 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_25_11_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-frame-19_73 {
+  width: 100%;
+  height: 844px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-rectangle-57_38 {
+  width: 390px;
+  height: 844px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  background-color: rgba(240.28846740722656, 240.28846740722656, 240.28846740722656, 1);
+}
+
+.Pixso-symbol-32_75 {
+  width: 78px;
+  height: 22px;
+  position: absolute;
+  left: 22px;
+  top: 71px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_73 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 71.79%;
+  height: 100%;
+  position: absolute;
+  left: 28.21%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-32_74 {
+  width: 24.36%;
+  height: 4.55%;
+  background-image: url(./image/Arrow20.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 75.64%;
+  top: 50%;
+  bottom: 45.45%;
+}
+
+.Pixso-group-46_31 {
+  width: 346px;
+  height: 61px;
+  position: absolute;
+  left: 22px;
+  top: 133px;
+}
+
+.Pixso-text-46_27 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: Bold;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 346px;
+  height: 61px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.Pixso-paragraph-46_27_0 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_27_0_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_27_1 {
+  line-height: 34px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_27_1_1 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-text-46_29 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: Medium;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 356px;
+  height: 607px;
+  position: absolute;
+  left: 22px;
+  top: 234px;
+}
+
+.Pixso-ordered_list-46_29_0 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_29_0_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_0_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_1 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_2 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_2_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_3 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-46_29_4 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_29_4_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_4_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_5 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_6 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_6_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_7 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-ordered_list-46_29_8 {
+  line-height: 21px;
+  list-style-type: decimal;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-list_item-46_29_8_0 {
+  line-height: 21px;
+  margin-inline-start: 24px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_8_0_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_9 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_10 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_10_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-paragraph-46_29_11 {
+  line-height: 21px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-span-46_29_11_1 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Medium";
+  font-weight: 300;
+  color: rgba(0, 0, 0, 1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.Pixso-frame-32_10 {
+  width: 100%;
+  height: 844px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.Pixso-rectangle-32_65 {
+  width: 390px;
+  height: 844px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  background-color: rgba(240.28846740722656, 240.28846740722656, 240.28846740722656, 1);
+}
+
+.Pixso-symbol-32_46 {
+  width: 254px;
+  height: 29px;
+  position: absolute;
+  left: 22px;
+  top: 149px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_17 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-symbol-32_47 {
+  width: 254px;
+  height: 61px;
+  position: absolute;
+  left: 22px;
+  top: 267px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_19 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-symbol-32_48 {
+  width: 327px;
+  height: 61px;
+  position: absolute;
+  left: 22px;
+  top: 416px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_20 {
+  font-size: 28px;
+  font-family: "Vipnagorgialla-Bold";
+  font-weight: 700;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 1);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-32_21 {
+  position: absolute;
+  inset: -150% -0.7935773661640466% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line5.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-32_21 {
+  position: absolute;
+  left: 23px;
+  top: 221.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-vector-32_23 {
+  position: absolute;
+  inset: -150% -0.7935773661640466% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line60.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-32_23 {
+  position: absolute;
+  left: 22px;
+  top: 371.5px;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-frame-32_66 {
+  width: 548.045654296875px;
+  height: 508.5486755371094px;
+  position: absolute;
+  left: -271.3173828125px;
+  top: 589.8917236328125px;
+}
+
+.Pixso-symbol-32_64 {
+  width: 548.045654296875px;
+  height: 508.5486755371094px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.Pixso-vector-32_58 {
+  width: 100%;
+  height: 100%;
+  background-image: url(./image/Vector.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-32_45 {
+  position: absolute;
+  inset: -150% -0.7935773661640466% -50% -0.7936258052390734% ;
+  background-image: url(./image/Line6.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.vector-wrapper-32_45 {
+  position: absolute;
+  left: 5.64%;
+  right: 62.05%;
+  top: 61.67%;
+  bottom: 38.21%;
+  width: 126.00396728515625px;
+  height: 1px;
+}
+
+.Pixso-symbol-32_81 {
+  width: 78px;
+  height: 22px;
+  position: absolute;
+  left: 22px;
+  top: 71px;
+  background-color: transparent;
+}
+
+.Pixso-paragraph-32_78 {
+  font-size: 16px;
+  font-family: "Argentum Sans-Light";
+  font-weight: 300;
+  letter-spacing: 0em;
+  color: rgba(0, 0, 0, 0.4000000059604645);
+  width: 71.79%;
+  height: 100%;
+  position: absolute;
+  left: 28.21%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+}
+
+.Pixso-vector-32_79 {
+  width: 24.36%;
+  height: 4.55%;
+  background-image: url(./image/Arrow2.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0%;
+  right: 75.64%;
+  top: 59.09%;
+  bottom: 36.36%;
+}
+
+
+  </style>
+</head>
+<body>
+<div class="scroll-container">
+  <div id="0_1" class="Pixso-canvas-0_1">
+    <div id="9_7" class="Pixso-frame-9_7">
+      <div id="32_62" class="Pixso-group-32_62">
+        <div id="19_2" class="Pixso-rectangle-19_2">
+          <div class="shadow-blend-19_2-1"></div>
+          <div class="shadow-blend-19_2-0"></div>
+        </div>
+        <div id="32_59" class="vector-wrapper-32_59">
+          <div id="32_59" class="Pixso-vector-32_59"></div>
+        </div>
+      </div>
+      <p id="9_102" class="Pixso-paragraph-9_102">Арахнофобия</p>
+      <div id="19_32" class="Pixso-text-19_32">
+        <p id="19_32_0" class="Pixso-paragraph-19_32_0">
+<span id="19_32_0_1" class="Pixso-span-19_32_0_1">Что такое</span></p>
+        <p id="19_32_1" class="Pixso-paragraph-19_32_1">
+<span id="19_32_1_1" class="Pixso-span-19_32_1_1">арахнофобия?</span></p>
+      </div>
+      <p id="19_21" class="Pixso-paragraph-19_21">Проявления</p>
+      <p id="32_52" class="Pixso-paragraph-32_52">Проявления</p>
+      <p id="19_53" class="Pixso-paragraph-19_53">Причины появления</p>
+      <div id="19_67" class="Pixso-text-19_67">
+        <p id="19_67_0" class="Pixso-paragraph-19_67_0">
+<span id="19_67_0_1" class="Pixso-span-19_67_0_1">Как уменьшить</span></p>
+        <p id="19_67_1" class="Pixso-paragraph-19_67_1">
+<span id="19_67_1_1" class="Pixso-span-19_67_1_1">страх?</span></p>
+      </div>
+      <p id="9_23" class="Pixso-paragraph-9_23">И как же от нее избавиться?</p>
+      <div id="19_13" class="Pixso-text-19_13">
+        <p id="19_13_0" class="Pixso-paragraph-19_13_0">
+<span id="19_13_0_1" class="Pixso-span-19_13_0_1">Арахнофобия- </span><span id="19_13_0_2" class="Pixso-span-19_13_0_2">распространенный и часто необоснованный страх пауков.</span></p>
+        <p id="19_13_1" class="Pixso-paragraph-19_13_1">&nbsp;</p>
+        <p id="19_13_2" class="Pixso-paragraph-19_13_2">
+<span id="19_13_2_1" class="Pixso-span-19_13_2_1">Даже картинки и видео с паукообразными могут вызывать панический страх у людей.</span></p>
+      </div>
+      <p id="19_36" class="Pixso-paragraph-19_36">Существует ряд проявлений данной фобии. Это как и физические реакции, так и эмоциональные.</p>
+      <p id="19_54" class="Pixso-paragraph-19_54">Причины появления различны. Негативный личный опыт, влияние окружения. Все это могло появлиять.</p>
+      <p id="19_68" class="Pixso-paragraph-19_68">Есть разные способы побороть фобию. От осознания, до постепенного привыкания и работы с мыслями.</p>
+      <div id="19_84" class="Pixso-rectangle-19_84"></div>
+      <p id="19_3" class="Pixso-paragraph-19_3">Spiders</p>
+      <div id="32_15" class="Pixso-symbol-32_15" style="cursor: pointer;">
+        <div id="19_4" class="Pixso-vector-19_4"></div>
+        <div id="19_5" class="Pixso-vector-19_5"></div>
+        <div id="19_6" class="Pixso-vector-19_6"></div>
+      </div>
+      <div id="19_15" class="vector-wrapper-19_15">
+        <div id="19_15" class="Pixso-vector-19_15"></div>
+      </div>
+      <div id="19_35" class="vector-wrapper-19_35">
+        <div id="19_35" class="Pixso-vector-19_35"></div>
+      </div>
+      <div id="19_55" class="vector-wrapper-19_55">
+        <div id="19_55" class="Pixso-vector-19_55"></div>
+      </div>
+      <div id="19_69" class="vector-wrapper-19_69">
+        <div id="19_69" class="Pixso-vector-19_69"></div>
+      </div>
+      <div id="19_19" class="Pixso-rectangle-19_19"></div>
+      <div id="19_40" class="Pixso-symbol-19_40" style="cursor: pointer;">
+        <p id="19_37" class="Pixso-paragraph-19_37">Подробнее </p>
+        <div id="19_39" class="Pixso-vector-19_39"></div>
+      </div>
+      <div id="19_58" class="Pixso-frame-19_58" style="cursor: pointer;">
+        <p id="3_3" class="Pixso-paragraph-3_3">Подробнее </p>
+        <div id="3_4" class="Pixso-vector-3_4"></div>
+      </div>
+      <div id="19_70" class="Pixso-frame-19_70" style="cursor: pointer;">
+        <p id="3_1" class="Pixso-paragraph-3_1">Подробнее </p>
+        <div id="3_2" class="Pixso-vector-3_2"></div>
+      </div>
+      <div id="19_79" class="Pixso-rectangle-19_79"></div>
+      <div id="19_85" class="Pixso-rectangle-19_85"></div>
+      <p id="19_86" class="Pixso-paragraph-19_86">Spiders</p>
+      <p id="19_88" class="Pixso-paragraph-19_88">Contact</p>
+      <p id="19_90" class="Pixso-paragraph-19_90">+7 999 888 77 67</p>
+      <p id="19_91" class="Pixso-paragraph-19_91">spiders333@gmail.com</p>
+      <div id="46_7" class="vector-wrapper-46_7">
+        <div id="46_7" class="Pixso-vector-46_7"></div>
+      </div>
+      <div id="46_8" class="vector-wrapper-46_8">
+        <div id="46_8" class="Pixso-vector-46_8"></div>
+      </div>
+      <div id="46_9" class="vector-wrapper-46_9">
+        <div id="46_9" class="Pixso-vector-46_9"></div>
+      </div>
+      <div id="46_13" class="Pixso-vector-46_13"></div>
+      <div id="46_15" class="Pixso-vector-46_15"></div>
+      <div id="46_19" class="Pixso-vector-46_19"></div>
+    </div>
+    <div id="19_41" class="Pixso-frame-19_41">
+      <div id="57_42" class="Pixso-rectangle-57_42"></div>
+      <div id="32_76" class="Pixso-symbol-32_76" style="cursor: pointer;">
+        <p id="19_49" class="Pixso-paragraph-19_49">Назад</p>
+        <div id="19_50" class="Pixso-vector-19_50"></div>
+      </div>
+      <p id="32_54" class="Pixso-paragraph-32_54">Проявления</p>
+      <div id="32_56" class="Pixso-text-32_56">
+        <ol id="32_56_0" start="1" class="Pixso-ordered_list-32_56_0">
+          <li id="32_56_0_0" class="Pixso-list_item-32_56_0_0">
+<span id="32_56_0_0_1" class="Pixso-span-32_56_0_0_1">Физические реакции</span></li>
+        </ol>
+        <p id="32_56_1" class="Pixso-paragraph-32_56_1">&nbsp;</p>
+        <p id="32_56_2" class="Pixso-paragraph-32_56_2">
+<span id="32_56_2_1" class="Pixso-span-32_56_2_1">Как и другие фобии, она может сопровождаться разными симптомами: учащённое сердцебиение, тремор и иногда приступами паники. Также возможно навязчивое ощущение, будто пауки ползают по телу.</span></p>
+        <p id="32_56_3" class="Pixso-paragraph-32_56_3">&nbsp;</p>
+        <ol id="32_56_4" start="1" class="Pixso-ordered_list-32_56_4">
+          <li id="32_56_4_0" class="Pixso-list_item-32_56_4_0">
+<span id="32_56_4_0_1" class="Pixso-span-32_56_4_0_1">Избегание определённых мест</span></li>
+        </ol>
+        <p id="32_56_5" class="Pixso-paragraph-32_56_5">&nbsp;</p>
+        <p id="32_56_6" class="Pixso-paragraph-32_56_6">
+<span id="32_56_6_1" class="Pixso-span-32_56_6_1">Люди могут стараться не посещать места, где могут быть пауки, например гаражи, подвалы, леса, поля и тому подобное. Если же где-либо паук был замечен, зачастую человек начинает высматривать их везде.</span></p>
+        <p id="32_56_7" class="Pixso-paragraph-32_56_7">&nbsp;</p>
+        <ol id="32_56_8" start="1" class="Pixso-ordered_list-32_56_8">
+          <li id="32_56_8_0" class="Pixso-list_item-32_56_8_0">
+<span id="32_56_8_0_1" class="Pixso-span-32_56_8_0_1">Навязчивые мысли</span></li>
+        </ol>
+        <p id="32_56_9" class="Pixso-paragraph-32_56_9">&nbsp;</p>
+        <p id="32_56_10" class="Pixso-paragraph-32_56_10">
+<span id="32_56_10_1" class="Pixso-span-32_56_10_1">Помимо вышеперечисленного, фобия может проявляться в виде навязчивых мыслях о пауках даже тогда, когда по близости их нет. Такие мысли очень тяжело контролировать. </span></p>
+        <p id="32_56_11" class="Pixso-paragraph-32_56_11">
+<span id="32_56_11_1" class="Pixso-span-32_56_11_1"> </span></p>
+      </div>
+    </div>
+    <div id="19_61" class="Pixso-frame-19_61">
+      <div id="57_40" class="Pixso-rectangle-57_40"></div>
+      <div id="32_71" class="Pixso-symbol-32_71" style="cursor: pointer;">
+        <p id="32_68" class="Pixso-paragraph-32_68">Назад</p>
+        <div id="32_69" class="Pixso-vector-32_69"></div>
+      </div>
+      <div id="46_24" class="Pixso-group-46_24">
+        <p id="46_22" class="Pixso-paragraph-46_22">Причины появления</p>
+      </div>
+      <div id="46_25" class="Pixso-text-46_25">
+        <ol id="46_25_0" start="1" class="Pixso-ordered_list-46_25_0">
+          <li id="46_25_0_0" class="Pixso-list_item-46_25_0_0">
+<span id="46_25_0_0_1" class="Pixso-span-46_25_0_0_1">Негативный личный опыт</span></li>
+        </ol>
+        <p id="46_25_1" class="Pixso-paragraph-46_25_1">&nbsp;</p>
+        <p id="46_25_2" class="Pixso-paragraph-46_25_2">
+<span id="46_25_2_1" class="Pixso-span-46_25_2_1">Фобия часто формируется после неприятного опыта, особенно если он произошел в детстве. К примеру, укус паука или внезапный контакт с ним.</span></p>
+        <p id="46_25_3" class="Pixso-paragraph-46_25_3">&nbsp;</p>
+        <ol id="46_25_4" start="1" class="Pixso-ordered_list-46_25_4">
+          <li id="46_25_4_0" class="Pixso-list_item-46_25_4_0">
+<span id="46_25_4_0_1" class="Pixso-span-46_25_4_0_1">Влияние окружения</span></li>
+        </ol>
+        <p id="46_25_5" class="Pixso-paragraph-46_25_5">&nbsp;</p>
+        <p id="46_25_6" class="Pixso-paragraph-46_25_6">
+<span id="46_25_6_1" class="Pixso-span-46_25_6_1">Если родители или близкие родственники остро реагируют на пауков, с большой вероятностью ребенок будет реагировать так же.</span></p>
+        <p id="46_25_7" class="Pixso-paragraph-46_25_7">&nbsp;</p>
+        <ol id="46_25_8" start="1" class="Pixso-ordered_list-46_25_8">
+          <li id="46_25_8_0" class="Pixso-list_item-46_25_8_0">
+<span id="46_25_8_0_1" class="Pixso-span-46_25_8_0_1">Социальные установки</span></li>
+        </ol>
+        <p id="46_25_9" class="Pixso-paragraph-46_25_9">&nbsp;</p>
+        <p id="46_25_10" class="Pixso-paragraph-46_25_10">
+<span id="46_25_10_1" class="Pixso-span-46_25_10_1">В фильмах, книгах и картинах зачастую пауки изображены огромными, страшными и опасными существами. Такие образы закрепляются в сознании человека и усиливают страх. </span></p>
+        <p id="46_25_11" class="Pixso-paragraph-46_25_11">
+<span id="46_25_11_1" class="Pixso-span-46_25_11_1"> </span></p>
+      </div>
+    </div>
+    <div id="19_73" class="Pixso-frame-19_73">
+      <div id="57_38" class="Pixso-rectangle-57_38"></div>
+      <div id="32_75" class="Pixso-symbol-32_75" style="cursor: pointer;">
+        <p id="32_73" class="Pixso-paragraph-32_73">Назад</p>
+        <div id="32_74" class="Pixso-vector-32_74"></div>
+      </div>
+      <div id="46_31" class="Pixso-group-46_31">
+        <div id="46_27" class="Pixso-text-46_27">
+          <p id="46_27_0" class="Pixso-paragraph-46_27_0">
+<span id="46_27_0_1" class="Pixso-span-46_27_0_1">Как уменьшить</span></p>
+          <p id="46_27_1" class="Pixso-paragraph-46_27_1">
+<span id="46_27_1_1" class="Pixso-span-46_27_1_1">страх?</span></p>
+        </div>
+      </div>
+      <div id="46_29" class="Pixso-text-46_29">
+        <ol id="46_29_0" start="1" class="Pixso-ordered_list-46_29_0">
+          <li id="46_29_0_0" class="Pixso-list_item-46_29_0_0">
+<span id="46_29_0_0_1" class="Pixso-span-46_29_0_0_1">Понять и осознать</span></li>
+        </ol>
+        <p id="46_29_1" class="Pixso-paragraph-46_29_1">&nbsp;</p>
+        <p id="46_29_2" class="Pixso-paragraph-46_29_2">
+<span id="46_29_2_1" class="Pixso-span-46_29_2_1">Попробовать понять, что зачастую страх иррационален и необаснован, а большинство пауков вовсе не опасны и не принесут никакого вреда. </span></p>
+        <p id="46_29_3" class="Pixso-paragraph-46_29_3">&nbsp;</p>
+        <ol id="46_29_4" start="1" class="Pixso-ordered_list-46_29_4">
+          <li id="46_29_4_0" class="Pixso-list_item-46_29_4_0">
+<span id="46_29_4_0_1" class="Pixso-span-46_29_4_0_1">Постепенное привыкание</span></li>
+        </ol>
+        <p id="46_29_5" class="Pixso-paragraph-46_29_5">&nbsp;</p>
+        <p id="46_29_6" class="Pixso-paragraph-46_29_6">
+<span id="46_29_6_1" class="Pixso-span-46_29_6_1">Просматривать картинки и видео с пауками, наблюдать за ними на расстоянии. </span></p>
+        <p id="46_29_7" class="Pixso-paragraph-46_29_7">&nbsp;</p>
+        <ol id="46_29_8" start="1" class="Pixso-ordered_list-46_29_8">
+          <li id="46_29_8_0" class="Pixso-list_item-46_29_8_0">
+<span id="46_29_8_0_1" class="Pixso-span-46_29_8_0_1">Работа с мыслями</span></li>
+        </ol>
+        <p id="46_29_9" class="Pixso-paragraph-46_29_9">&nbsp;</p>
+        <p id="46_29_10" class="Pixso-paragraph-46_29_10">
+<span id="46_29_10_1" class="Pixso-span-46_29_10_1">Когда появляются такие мысли, как “Он обязательно меня укусит” или “Он прыгнет на меня”, попробовать заменить их на более позитивные, например “Он не ядовитый” или “Он сам меня боится”.</span></p>
+        <p id="46_29_11" class="Pixso-paragraph-46_29_11">
+<span id="46_29_11_1" class="Pixso-span-46_29_11_1"> </span></p>
+      </div>
+    </div>
+    <div id="32_10" class="Pixso-frame-32_10">
+      <div id="32_65" class="Pixso-rectangle-32_65"></div>
+      <div id="32_46" class="Pixso-symbol-32_46" style="cursor: pointer;">
+        <p id="32_17" class="Pixso-paragraph-32_17">Проявления</p>
+      </div>
+      <div id="32_47" class="Pixso-symbol-32_47" style="cursor: pointer;">
+        <p id="32_19" class="Pixso-paragraph-32_19">Причины появления</p>
+      </div>
+      <div id="32_48" class="Pixso-symbol-32_48" style="cursor: pointer;">
+        <p id="32_20" class="Pixso-paragraph-32_20">Как уменьшить страх?</p>
+      </div>
+      <div id="32_21" class="vector-wrapper-32_21">
+        <div id="32_21" class="Pixso-vector-32_21"></div>
+      </div>
+      <div id="32_23" class="vector-wrapper-32_23">
+        <div id="32_23" class="Pixso-vector-32_23"></div>
+      </div>
+      <div id="32_66" class="Pixso-frame-32_66">
+        <div id="32_64" class="Pixso-symbol-32_64">
+          <div id="32_58" class="Pixso-vector-32_58"></div>
+        </div>
+      </div>
+      <div id="32_45" class="vector-wrapper-32_45">
+        <div id="32_45" class="Pixso-vector-32_45"></div>
+      </div>
+      <div id="32_81" class="Pixso-symbol-32_81" style="cursor: pointer;">
+        <p id="32_78" class="Pixso-paragraph-32_78">Назад</p>
+        <div id="32_79" class="Pixso-vector-32_79"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+const $ = id => document.getElementById(id);
+
+ $('19_41').style.display = "none";
+ $('19_61').style.display = "none";
+ $('19_73').style.display = "none";
+ $('32_10').style.display = "none";
+
+CustomEase.create("LINEAR", "0,0,1,1");
+
+const tl_1 = gsap.timeline({ paused: true })
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('32_10'), {position: 'absolute', top: 0, left: 0})
+  .set($('32_10'), { display: 'block', x: '0%', y: '0%' })
+    .set($('9_7'), { y: '0', zIndex: 1 })
+    .to($('9_7'), { y: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' })
+    .to($('9_7'), { display: 'none', duration: '0' } );
+
+$('32_15').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_1.invalidate().restart();
+});
+
+const tl_2 = gsap.timeline({ paused: true })
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), { display: 'block', x: '100%', y: '0%' })
+    .set($('9_7'), { x: '0', y: '0' })
+    .to($('19_41'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('9_7'), { x: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('9_7'), { display: 'none' });
+
+$('19_40').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_2.invalidate().restart();
+});
+
+const tl_3 = gsap.timeline({ paused: true })
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), { display: 'block', x: '100%', y: '0%' })
+    .set($('9_7'), { x: '0', y: '0' })
+    .to($('19_41'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('9_7'), { x: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('9_7'), { display: 'none' });
+
+$('19_58').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_3.invalidate().restart();
+});
+
+const tl_4 = gsap.timeline({ paused: true })
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), { display: 'block', x: '100%', y: '0%' })
+    .set($('9_7'), { x: '0', y: '0' })
+    .to($('19_41'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('9_7'), { x: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('9_7'), { display: 'none' });
+
+$('19_70').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_4.invalidate().restart();
+});
+
+const tl_5 = gsap.timeline({ paused: true })
+  .set($('19_41'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), { display: 'block', x: '-100%', y: '0%' })
+    .set($('19_41'), { x: '0', y: '0' })
+    .to($('9_7'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('19_41'), { x: '100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('19_41'), { display: 'none' });
+
+$('32_76').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_5.invalidate().restart();
+});
+
+const tl_6 = gsap.timeline({ paused: true })
+  .set($('19_61'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), { display: 'block', x: '-100%', y: '0%' })
+    .set($('19_61'), { x: '0', y: '0' })
+    .to($('9_7'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('19_61'), { x: '100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('19_61'), { display: 'none' });
+
+$('32_71').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_6.invalidate().restart();
+});
+
+const tl_7 = gsap.timeline({ paused: true })
+  .set($('19_73'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), { display: 'block', x: '-100%', y: '0%' })
+    .set($('19_73'), { x: '0', y: '0' })
+    .to($('9_7'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('19_73'), { x: '100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('19_73'), { display: 'none' });
+
+$('32_75').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_7.invalidate().restart();
+});
+
+const tl_8 = gsap.timeline({ paused: true })
+  .set($('32_10'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_41'), { display: 'block', x: '100%', y: '0%' })
+    .set($('32_10'), { x: '0', y: '0' })
+    .to($('19_41'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('32_10'), { x: '-30%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('32_10'), { display: 'none' });
+
+$('32_46').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_8.invalidate().restart();
+});
+
+const tl_9 = gsap.timeline({ paused: true })
+  .set($('32_10'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_61'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_61'), { display: 'block', x: '100%', y: '0%' })
+    .set($('32_10'), { x: '0', y: '0' })
+    .to($('19_61'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('32_10'), { x: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('32_10'), { display: 'none' });
+
+$('32_47').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_9.invalidate().restart();
+});
+
+const tl_10 = gsap.timeline({ paused: true })
+  .set($('32_10'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_73'), {position: 'absolute', top: 0, left: 0})
+  .set($('19_73'), { display: 'block', x: '100%', y: '0%' })
+    .set($('32_10'), { x: '0', y: '0' })
+    .to($('19_73'), { x: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('32_10'), { x: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('32_10'), { display: 'none' });
+
+$('32_48').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_10.invalidate().restart();
+});
+
+const tl_11 = gsap.timeline({ paused: true })
+  .set($('32_10'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), {position: 'absolute', top: 0, left: 0})
+  .set($('9_7'), { display: 'block', x: '0%', y: '100%'})
+    .set($('32_10'), { x: '0', y: '0'})
+    .to($('9_7'), { y: '0%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .to($('32_10'), { y: '-100%', duration: '1.2501229248046875', ease: 'LINEAR' }, 0)
+    .set($('32_10'), { display: 'none' });
+
+$('32_81').addEventListener("click", e => {
+  e.stopPropagation();
+  tl_11.invalidate().restart();
+});
+</script>
+
+</body>
+</html>
